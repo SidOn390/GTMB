@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "88852220706",
+    "project_id": "gtmb-aba62",
+    "storage_bucket": "gtmb-aba62.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88852220706:android:e48726e74d032c3901737b",
+        "android_client_info": {
+          "package_name": "COM.EXAMPLE.GTMB"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL2I4krqMQKCnnYerUlIHrNYaJIbOwzJA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

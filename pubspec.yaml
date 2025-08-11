@@ -1,0 +1,49 @@
+
+name: accounting_app
+
+description: A Flutter accounting application with Firebase backend.
+
+publish_to: 'none' # This is a private package.
+
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+# Dependencies used by the application
+# Note: Some packages will be utilized in later development phases
+# such as authentication, Firestore, routing, PDF export, etc.
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  # Firebase packages pinned to versions compatible with
+  # firebase_core 2.x. Using older stable versions avoids version
+  # solving issues when running `flutter pub get` on Flutter 3.22.
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.20.0
+  cloud_firestore: ^4.17.5
+  firebase_storage: ^11.7.0
+  flutter_riverpod: ^2.4.0
+  go_router: ^12.0.0
+  intl: ^0.18.0
+  pdf: ^3.10.4
+  printing: ^5.10.5
+  flutter_typeahead: ^5.0.1
+  uuid: ^3.0.7
+  collection: ^1.18.0
+  # Flushbar for showing top notifications
+  another_flushbar: ^1.10.28
+  dropdown_search: ^5.0.6
+
+# Development dependencies
+# Includes testing and linting packages
+# These help maintain code quality and standards
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
