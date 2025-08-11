@@ -64,6 +64,13 @@
       ]
     },
     {
+      "name": "another_flushbar",
+      "version": "1.12.30",
+      "dependencies": [
+        "flutter"
+      ]
+    },
+    {
       "name": "collection",
       "version": "1.19.1",
       "dependencies": []
@@ -741,13 +748,6 @@
         "firebase_core_platform_interface",
         "flutter",
         "meta"
-      ]
-    },
-    {
-      "name": "another_flushbar",
-      "version": "1.12.30",
-      "dependencies": [
-        "flutter"
       ]
     }
   ],

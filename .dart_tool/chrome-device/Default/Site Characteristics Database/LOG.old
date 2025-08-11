@@ -1,3 +1,5 @@
-2025/08/10-18:52:27.005 5820 Reusing MANIFEST C:\Users\siddh\AppData\Local\Temp\flutter_tools.7f7fdefb\flutter_tools_chrome_device.af89e7a1\Default\Site Characteristics Database/MANIFEST-000001
-2025/08/10-18:52:27.006 5820 Recovering log #3
-2025/08/10-18:52:27.007 5820 Reusing old log C:\Users\siddh\AppData\Local\Temp\flutter_tools.7f7fdefb\flutter_tools_chrome_device.af89e7a1\Default\Site Characteristics Database/000003.log 
+2025/08/11-09:31:14.524 1464 Log #3: 10 ops saved to Table #4 OK
+2025/08/11-09:31:14.529 1464 Archiving C:\Users\siddh\AppData\Local\Temp\flutter_tools.9b63e6b5\flutter_tools_chrome_device.42c06ecb\Default\Site Characteristics Database/000003.log: OK
+2025/08/11-09:31:14.530 1464 Table #4: 10 entries OK
+2025/08/11-09:31:14.536 1464 Archiving C:\Users\siddh\AppData\Local\Temp\flutter_tools.9b63e6b5\flutter_tools_chrome_device.42c06ecb\Default\Site Characteristics Database/MANIFEST-000001: OK
+2025/08/11-09:31:14.551 1464 **** Repaired leveldb C:\Users\siddh\AppData\Local\Temp\flutter_tools.9b63e6b5\flutter_tools_chrome_device.42c06ecb\Default\Site Characteristics Database; recovered 1 files; 381 bytes. Some data may have been lost. ****
